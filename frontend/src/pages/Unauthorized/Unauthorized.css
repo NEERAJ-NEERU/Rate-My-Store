@@ -1,0 +1,14 @@
+.unauthorized-container {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.unauthorized-title {
+  font-size: 24px;
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+.unauthorized-text {
+  color: #555;
+}

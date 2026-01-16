@@ -1,0 +1,1161 @@
+2026-01-15 21:42:13 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-15 21:42:13 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-15 21:53:02 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-15 21:56:32 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-15 21:56:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-15 22:06:33 [DEBUG]: GET / {"service":"ratemystore-api","ip":"::1"}
+2026-01-15 22:06:33 [WARN]: 404 Not Found: GET / {"service":"ratemystore-api"}
+2026-01-15 22:06:33 [DEBUG]: GET /favicon.ico {"service":"ratemystore-api","ip":"::1"}
+2026-01-15 22:06:33 [WARN]: 404 Not Found: GET /favicon.ico {"service":"ratemystore-api"}
+2026-01-16 13:52:24 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 13:52:24 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 13:52:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:52:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:53:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:54:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:55:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:55:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:55:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:55:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:55:14 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 13:56:19 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 13:56:19 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 13:56:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:56:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:57:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:06 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:06 [ERROR]: Login error {"service":"ratemystore-api","error":"Illegal arguments: string, undefined"}
+2026-01-16 13:58:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:08 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:08 [ERROR]: Login error {"service":"ratemystore-api","error":"Illegal arguments: string, undefined"}
+2026-01-16 13:58:09 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:09 [ERROR]: Login error {"service":"ratemystore-api","error":"Illegal arguments: string, undefined"}
+2026-01-16 13:58:09 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:09 [ERROR]: Login error {"service":"ratemystore-api","error":"Illegal arguments: string, undefined"}
+2026-01-16 13:58:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:58:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 13:59:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:00:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:05 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:01:05 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:01:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:01:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:49 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:50 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:02:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:02:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:03:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:48 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:48 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:04:50 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:51 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:04:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:04:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:33 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:05:33 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:05:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:05:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:06:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:25 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:25 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:07:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:27 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:27 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:07:30 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:30 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:30 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:07:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:30 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:07:30 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:30 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:07:30 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:31 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:31 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:07:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:16 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:08:16 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:08:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:08:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:46 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:46 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:09:48 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:48 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:09:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:49 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:49 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:49 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:09:49 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:09:49 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:49 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:09:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:57 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:58 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:58 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:59 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:09:59 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:43 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:10:43 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:10:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:10:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:46 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:46 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:11:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:11:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:12:16 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:20:14 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:20:14 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:20:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:20:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:59 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:21:59 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:01 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:01 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:02 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:02 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:02 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:02 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:02 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:02 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:02 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:02 [WARN]: Login attempt with non-existent email: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:22:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:28 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:22:50 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:22:50 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:22:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:22:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:33 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:23:33 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:23:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:53 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:56 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:23:59 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:02 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:29 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:30 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:24:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:32 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:32 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:24:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:51 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:51 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:24:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:53 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:53 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:24:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:24:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:08 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:11 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:17 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:20 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:23 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:25:38 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:26:10 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:26:10 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:26:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:26:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:57 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:57 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:27:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:59 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:27:59 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:28:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:20 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:20 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:28:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:21 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:22 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:28:23 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:23 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:23 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:28:23 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 14:28:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:28:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:07 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:07 [WARN]: Failed login attempt for user: mike@example.com {"service":"ratemystore-api"}
+2026-01-16 14:29:08 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:08 [WARN]: Failed login attempt for user: mike@example.com {"service":"ratemystore-api"}
+2026-01-16 14:29:09 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:09 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:09 [WARN]: Failed login attempt for user: mike@example.com {"service":"ratemystore-api"}
+2026-01-16 14:29:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:09 [WARN]: Failed login attempt for user: mike@example.com {"service":"ratemystore-api"}
+2026-01-16 14:29:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:29:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:21 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:24 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:27 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:30 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:33 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:36 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:45 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:48 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:30:57 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:03 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:09 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:18 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:31:19 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:32:26 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:32:26 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:32:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:32:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:22 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:22 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:33:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:23 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:33:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:33:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:33:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:33:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:33:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:34:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:35:28 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:38:14 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:38:14 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:38:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:38:53 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:39:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 14:39:08 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:39:08 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:39:12 [INFO]: HTTP server closed {"service":"ratemystore-api"}
+2026-01-16 14:39:24 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:39:54 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:39:54 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:40:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:40:57 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:42:26 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:42:26 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:42:49 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:43:50 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:43:50 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:44:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:45:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:46:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:47:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:48:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:49:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:00 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:27 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:28 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:50:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:28 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:28 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:50:29 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:29 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:50:29 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:29 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 14:50:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:50:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:51:33 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:55:38 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:55:38 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:55:59 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:56:33 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:56:33 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:57:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 14:57:57 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 14:59:02 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 14:59:02 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 14:59:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:00:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:07 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:08 [INFO]: User logged in: john@example.com {"service":"ratemystore-api"}
+2026-01-16 15:01:08 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:08 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 15:01:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:01:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:02:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:03:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:03:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:03:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:03:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:03:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:04:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:05:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:06:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 15:07:06 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:39 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 18:16:39 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 18:16:39 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:16:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::ffff:127.0.0.1"}
+2026-01-16 18:17:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:56 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:56 [INFO]: User logged in: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 18:17:56 [DEBUG]: GET /api/admin/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:56 [INFO]: Admin dashboard accessed {"service":"ratemystore-api"}
+2026-01-16 18:17:56 [DEBUG]: GET /api/admin/users {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:56 [INFO]: Admin retrieved users list: undefined users {"service":"ratemystore-api"}
+2026-01-16 18:17:56 [DEBUG]: GET /api/admin/stores {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:17:56 [INFO]: Admin retrieved stores list: undefined stores {"service":"ratemystore-api"}
+2026-01-16 18:42:20 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 18:42:20 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 18:43:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:42 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:42 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 18:44:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:43 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:43 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 18:44:44 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:44 [WARN]: Failed login attempt for user: admin@ratemystore.com {"service":"ratemystore-api"}
+2026-01-16 18:44:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:44:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:45:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:46:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:22 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:22 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:23 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:23 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:24 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:24 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:25 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:26 [WARN]: Failed login attempt for user: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:47:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:47:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:48:36 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 18:50:13 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 18:50:13 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 18:51:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:51:19 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 18:54:44 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 18:54:44 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 18:55:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:14 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:44 [DEBUG]: POST /api/auth/login {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:44 [INFO]: User logged in: john@example.com {"service":"ratemystore-api"}
+2026-01-16 18:55:44 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:44 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 18:55:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:55:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:56:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:57:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:58:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:42 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:46 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:46 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 18:59:47 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:47 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:47 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 18:59:50 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:51 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:51 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:51 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 18:59:54 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 18:59:58 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:01 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:04 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:07 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:10 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:13 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:16 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:19 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:22 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:25 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:28 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:31 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:34 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:37 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:40 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:43 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:46 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:49 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:52 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:00:55 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:01:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:01:35 [INFO]: SIGINT signal received: closing HTTP server {"service":"ratemystore-api"}
+2026-01-16 19:01:53 [INFO]: Database initialized successfully {"service":"ratemystore-api"}
+2026-01-16 19:01:53 [INFO]: Server is running on port 5000 {"service":"ratemystore-api","environment":"development","nodeVersion":"v22.16.0"}
+2026-01-16 19:02:05 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:12 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:15 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:26 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:26 [DEBUG]: GET /api/owner/dashboard {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:26 [INFO]: Owner dashboard accessed: 2 {"service":"ratemystore-api"}
+2026-01-16 19:02:29 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:32 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:35 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:38 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:41 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}
+2026-01-16 19:02:44 [DEBUG]: GET /api/health {"service":"ratemystore-api","ip":"::1"}

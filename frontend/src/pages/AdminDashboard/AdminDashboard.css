@@ -1,0 +1,14 @@
+.admin-container {
+  padding: 20px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 18px;
+}

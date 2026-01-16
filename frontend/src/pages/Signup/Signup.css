@@ -1,0 +1,275 @@
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.signup-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.signup-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #333;
+  text-align: center;
+}
+
+.signup-subtitle {
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Form Styles */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-input,
+.signup-input {
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-input:focus,
+.signup-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.form-input:disabled,
+.signup-input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-input.error,
+.signup-input.error {
+  border-color: #dc3545;
+}
+
+.form-input.error:focus,
+.signup-input.error:focus {
+  box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.form-input.textarea {
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+/* Field Hint */
+.field-hint {
+  font-size: 12px;
+  text-align: right;
+}
+
+.field-hint .valid {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.field-hint .invalid {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Validation Errors */
+.validation-errors {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.error-message {
+  font-size: 12px;
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Password Hints */
+.password-hints {
+  background-color: #f0f7ff;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #667eea;
+  font-size: 12px;
+}
+
+.password-hints .hint-title {
+  margin: 0 0 6px 0;
+  font-weight: 600;
+  color: #667eea;
+}
+
+.hints-list {
+  margin: 0;
+  padding-left: 18px;
+  color: #666;
+}
+
+.hints-list li {
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+.hints-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Password Requirements */
+.password-requirements {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background-color: #fff3cd;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border-left: 4px solid #ffc107;
+}
+
+.requirement-error {
+  font-size: 12px;
+  color: #856404;
+  font-weight: 500;
+}
+
+/* Buttons */
+.signup-btn {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.signup-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.signup-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.signup-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Login Link */
+.login-link {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+.login-link .link {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.login-link .link:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .signup-card {
+    padding: 24px;
+  }
+
+  .signup-title {
+    font-size: 24px;
+  }
+
+  .signup-form {
+    gap: 16px;
+  }
+
+  .password-hints,
+  .password-requirements {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .signup-container {
+    padding: 12px;
+  }
+
+  .signup-card {
+    padding: 20px;
+  }
+
+  .signup-title {
+    font-size: 22px;
+  }
+
+  .form-input,
+  .signup-input {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
