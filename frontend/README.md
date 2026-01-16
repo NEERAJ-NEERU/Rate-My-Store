@@ -1,16 +1,115 @@
-# React + Vite
+⭐ RateMyStore – Store Rating System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Full-Stack Web Application that allows users to rate stores (1–5) with role-based access control.
+Built as part of a Full Stack Intern Coding Challenge using React, Node.js, Express, and SQLite.
 
-Currently, two official plugins are available:
+📌 Project Overview
+*RateMyStore is a role-based platform where:
+*dmins manage users and stores
+*Users browse stores and submit ratings
+*Store Owners view ratings and customer feedback
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The application uses a single login system and redirects users to dashboards based on their roles.
 
-## React Compiler
+🛠 Tech Stack
+Frontend
+*React (Vite)
+*React Router DOM
+*CSS (component-level styling)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Backend
+*Node.js
+*Express.js
+*JWT Authentication
+*bcrypt (password hashing)
 
-## Expanding the ESLint configuration
+Database
+*SQLite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👥 User Roles & Features
+🔑 Admin
+*Login
+*View dashboard statistics:
+    *Total users
+    *Total stores
+    *Total ratings
+*View users list
+*View stores list
+*Logout
+
+👤 Normal User
+*Signup & Login
+*View all stores
+*Search stores
+*Submit & update ratings (1–5)
+*Logout
+
+🏪 Store Owner
+*Login
+*View average store rating
+*View users who rated the store
+*Logout
+
+📂 Folder Structure
+frontend/
+│
+├── src/
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── Footer.jsx
+│   │   ├── ProtectedRoute.jsx
+│   │   ├── StatsCard.jsx
+│   │   ├── UserTable.jsx
+│   │   ├── StoreTable.jsx
+│   │   ├── SearchInput.jsx
+│   │   ├── RatingStars.jsx
+│   │   └── Loader.jsx
+│   │
+│   ├── pages/
+│   │   ├── Login/
+│   │   │   └── Login.jsx
+│   │   ├── Signup/
+│   │   │   └── Signup.jsx
+│   │   ├── AdminDashboard/
+│   │   │   └── AdminDashboard.jsx
+│   │   ├── UserDashboard/
+│   │   │   └── UserDashboard.jsx
+│   │   ├── OwnerDashboard/
+│   │   │   └── OwnerDashboard.jsx
+│   │   ├── UpdatePassword/
+│   │   │   └── UpdatePassword.jsx
+│   │   ├── Unauthorized/
+│   │   │   └── Unauthorized.jsx
+│   │   └── NotFound.jsx
+│   │
+│   ├── styles/
+│   │   ├── header.css
+│   │   ├── footer.css
+│   │   ├── login.css
+│   │   ├── signup.css
+│   │   ├── adminDashboard.css
+│   │   ├── userDashboard.css
+│   │   ├── ownerDashboard.css
+│   │   ├── table.css
+│   │   ├── statsCard.css
+│   │   └── loader.css
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+└── package.json
+
+🔐 Authentication Flow
+*Single login page for all users
+*Role stored in localStorage
+*Role-based route protection using ProtectedRoute
+*Unauthorized users redirected automatically
+
+📋 Form Validations
+*Name: 20–60 characters
+*Address: Max 400 characters
+*Password:
+    *8–16 characters
+    *At least one uppercase letter
+    *At least one special character
+*Email: Valid email format
